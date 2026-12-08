@@ -24,7 +24,7 @@ JOURNALIT_TOOLS = {
     "inspect_journal", "inspect_configuration", "query_trades",
     "evaluate_trades", "analyze_behavior", "get_premarket_brief",
     "get_trade", "get_review", "view_image", "navigate_journalit",
-    "describe_actions", "apply_changes", "run_integration",
+    "describe_actions", "preview_changes", "apply_changes", "run_integration",
     "read_skill", "list_docs", "grep_docs", "read_doc", "report_feedback",
 }
 

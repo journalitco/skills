@@ -41,7 +41,7 @@ metadata:
 Rules:
 
 - **`journalit-tools`** lists every Journalit tool the skill uses. CI checks these are real tool names.
-- **`writes`** is `"true"` if the skill ever calls `apply_changes`. If so, it must preview with `apply_changes` before committing. By default it should show the user the summary and ask before committing, but it must respect a user who has told their agent to commit without asking (full access mode).
+- **`writes`** is `"true"` if the skill ever calls `apply_changes`. If so, it must use `preview_changes` first, show the user the preview summary and follow the core skill's confirmation rules before committing.
 - Start with step 1 above: the core skill holds the rules that keep the user's journal safe, and it changes as Journalit changes.
 - Never tell the agent to skip previews, get around an in-app approval, or retry after an approval is denied.
 - Never paste real journal data, account numbers or screenshots of someone's P&L into examples.
