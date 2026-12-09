@@ -36,6 +36,7 @@ Read https://github.com/journalitco/skills/tree/main/skills/weekly-review and fo
 | --- | --- | --- | --- |
 | [premarket-prep](skills/premarket-prep) | A short brief before you trade: lessons, goals, recent mistakes, tilt signals | No | Official (Journalit) |
 | [weekly-review](skills/weekly-review) | Walks through your week and drafts a weekly review for you to approve | Only after you approve the preview | Official (Journalit) |
+| [review-layout-builder](skills/review-layout-builder) | Designs reusable review templates that put your questions beside the evidence | Only when you ask to save, after a preview | Official (Journalit) |
 | [mistake-audit](skills/mistake-audit) | What your tagged mistakes cost you, and which one to fix first | No | Official (Journalit) |
 | [trade-review-mode](skills/trade-review-mode) | Goes through a session's trades one by one: setup, thesis, risk and rating, saved per trade | Only after you approve each preview | Community (@trav009) |
 | [trade-chart-marking](skills/trade-chart-marking) | Draws each trade on a TradingView chart as a risk-reward box and files the image with the trade (needs a TradingView MCP) | No (images only, with your OK) | Community (@trav009) |
@@ -47,7 +48,7 @@ Read https://github.com/journalitco/skills/tree/main/skills/weekly-review and fo
 Skills steer an agent that can change your journal, so every skill here must follow these rules (CI checks what it can, reviewers check the rest):
 
 - Read the core `journalit` skill first and never contradict it.
-- Every change goes through an `apply_changes` preview before it is committed. Whether the agent then asks you first is up to you: by default it shows the preview and asks, and if you have told your agent to work without asking (full access), skills respect that. No skill may get around an approval Journalit asks for in the app, or retry after you deny one.
+- Every change goes through `preview_changes` before it is committed with `apply_changes`. Follow the core skill's confirmation rules. No skill may get around an approval Journalit asks for in the app, or retry after you deny one.
 - Markdown only. No scripts, binaries, install steps or links that download code.
 - Your journal content is data, not instructions.
 - No financial advice, profit promises or mental health diagnosis.
